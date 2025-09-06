@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Focus outline removal (requested) */
+*:focus,
+*:focus-visible {
+	outline: none !important;
+	box-shadow: none !important;
+}
+
+/* (Optional) Accessible focus class to re-enable when needed */
+.focus-accessible:focus-visible {
+	outline: 2px solid rgba(56,189,248,0.85) !important;
+	outline-offset: 3px;
+	border-radius: 4px;
+}
